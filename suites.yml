@@ -1,0 +1,30 @@
+version: 1
+suites:
+  - name: nuxt-reference-desktop
+    framework: nuxt
+    status: reference
+    repositories:
+      - https://github.com/owdproject/nuxt-desktop
+      - https://github.com/owdproject/nuxt
+  - name: react-reference-desktop
+    framework: react
+    status: reference
+    repositories:
+      - https://github.com/owdproject/react-desktop
+      - https://github.com/owdproject/react
+  - name: angular-reference-desktop
+    framework: angular
+    status: reference
+    repositories:
+      - https://github.com/owdproject/angular-desktop
+      - https://github.com/owdproject/angular
+  - name: atproto-os
+    framework: nuxt
+    status: complete-experience
+    repositories:
+      - https://github.com/atproto-os/client
+      - https://github.com/owdproject/nuxt-app-atproto
+      - https://github.com/owdproject/nuxt-module-atproto
+      - https://github.com/owdproject/nuxt-module-atproto-jetstream
+      - https://github.com/owdproject/nuxt-module-atproto-persistence
+    note: Suite label for this composition; the linked repositories remain the canonical source projects.

@@ -1,0 +1,159 @@
+[submodule "suites/atproto-os"]
+	path = suites/atproto-os
+	url = https://github.com/atproto-os/client
+[submodule "core"]
+	path = core
+	url = https://github.com/owdproject/core
+[submodule "nuxt/desktop"]
+	path = nuxt/desktop
+	url = https://github.com/owdproject/nuxt-desktop
+[submodule "nuxt/desktop-template"]
+	path = nuxt/desktop-template
+	url = https://github.com/owdproject/desktop-template
+[submodule "nuxt/integrations/nuxt"]
+	path = nuxt/integrations/nuxt
+	url = https://github.com/owdproject/nuxt
+[submodule "react/desktop"]
+	path = react/desktop
+	url = https://github.com/owdproject/react-desktop
+[submodule "react/integrations/react"]
+	path = react/integrations/react
+	url = https://github.com/owdproject/react
+[submodule "angular/desktop"]
+	path = angular/desktop
+	url = https://github.com/owdproject/angular-desktop
+[submodule "angular/integrations/angular"]
+	path = angular/integrations/angular
+	url = https://github.com/owdproject/angular
+[submodule "astro/integrations/astro"]
+	path = astro/integrations/astro
+	url = https://github.com/owdproject/astro
+[submodule "svelte/integrations/svelte"]
+	path = svelte/integrations/svelte
+	url = https://github.com/owdproject/svelte
+[submodule "vue/integrations/vue"]
+	path = vue/integrations/vue
+	url = https://github.com/owdproject/vue
+[submodule "astro/desktop"]
+	path = astro/desktop
+	url = https://github.com/owdproject/astro-desktop
+[submodule "svelte/desktop"]
+	path = svelte/desktop
+	url = https://github.com/owdproject/svelte-desktop
+[submodule "vue/desktop"]
+	path = vue/desktop
+	url = https://github.com/owdproject/vue-desktop
+[submodule "nuxt/apps/app-template"]
+	path = nuxt/apps/app-template
+	url = https://github.com/owdproject/app-template
+[submodule "nuxt/apps/nuxt-app-about"]
+	path = nuxt/apps/nuxt-app-about
+	url = https://github.com/owdproject/nuxt-app-about
+[submodule "nuxt/apps/nuxt-app-atproto"]
+	path = nuxt/apps/nuxt-app-atproto
+	url = https://github.com/owdproject/nuxt-app-atproto
+[submodule "nuxt/apps/nuxt-app-classic-audioplayer"]
+	path = nuxt/apps/nuxt-app-classic-audioplayer
+	url = https://github.com/owdproject/nuxt-app-classic-audioplayer
+[submodule "nuxt/apps/nuxt-app-classic-videoplayer"]
+	path = nuxt/apps/nuxt-app-classic-videoplayer
+	url = https://github.com/owdproject/nuxt-app-classic-videoplayer
+[submodule "nuxt/apps/nuxt-app-debug"]
+	path = nuxt/apps/nuxt-app-debug
+	url = https://github.com/owdproject/nuxt-app-debug
+[submodule "nuxt/apps/nuxt-app-dino"]
+	path = nuxt/apps/nuxt-app-dino
+	url = https://github.com/owdproject/nuxt-app-dino
+[submodule "nuxt/apps/app-gridsky"]
+	path = nuxt/apps/app-gridsky
+	url = https://github.com/owdproject/app-gridsky
+[submodule "nuxt/apps/nuxt-app-soundcloud"]
+	path = nuxt/apps/nuxt-app-soundcloud
+	url = https://github.com/owdproject/nuxt-app-soundcloud
+[submodule "nuxt/apps/nuxt-app-terminal"]
+	path = nuxt/apps/nuxt-app-terminal
+	url = https://github.com/owdproject/nuxt-app-terminal
+[submodule "nuxt/apps/nuxt-app-todo"]
+	path = nuxt/apps/nuxt-app-todo
+	url = https://github.com/owdproject/nuxt-app-todo
+[submodule "nuxt/apps/nuxt-app-twitch-chat"]
+	path = nuxt/apps/nuxt-app-twitch-chat
+	url = https://github.com/owdproject/nuxt-app-twitch-chat
+[submodule "nuxt/apps/nuxt-app-wasmboy"]
+	path = nuxt/apps/nuxt-app-wasmboy
+	url = https://github.com/owdproject/nuxt-app-wasmboy
+[submodule "nuxt/apps/nuxt-app-youtube"]
+	path = nuxt/apps/nuxt-app-youtube
+	url = https://github.com/owdproject/nuxt-app-youtube
+[submodule "nuxt/apps/owd-app-slowroads"]
+	path = nuxt/apps/owd-app-slowroads
+	url = https://github.com/dxlliv/owd-app-slowroads
+[submodule "nuxt/modules/module-template"]
+	path = nuxt/modules/module-template
+	url = https://github.com/owdproject/module-template
+[submodule "nuxt/modules/nuxt-kit-nuxt-ui"]
+	path = nuxt/modules/nuxt-kit-nuxt-ui
+	url = https://github.com/owdproject/nuxt-kit-nuxt-ui
+[submodule "nuxt/modules/nuxt-kit-primevue"]
+	path = nuxt/modules/nuxt-kit-primevue
+	url = https://github.com/owdproject/nuxt-kit-primevue
+[submodule "nuxt/modules/nuxt-kit-tailwind"]
+	path = nuxt/modules/nuxt-kit-tailwind
+	url = https://github.com/owdproject/nuxt-kit-tailwind
+[submodule "nuxt/modules/nuxt-module-atproto"]
+	path = nuxt/modules/nuxt-module-atproto
+	url = https://github.com/owdproject/nuxt-module-atproto
+[submodule "nuxt/modules/nuxt-module-atproto-jetstream"]
+	path = nuxt/modules/nuxt-module-atproto-jetstream
+	url = https://github.com/owdproject/nuxt-module-atproto-jetstream
+[submodule "nuxt/modules/nuxt-module-atproto-persistence"]
+	path = nuxt/modules/nuxt-module-atproto-persistence
+	url = https://github.com/owdproject/nuxt-module-atproto-persistence
+[submodule "nuxt/modules/nuxt-module-fs"]
+	path = nuxt/modules/nuxt-module-fs
+	url = https://github.com/owdproject/nuxt-module-fs
+[submodule "nuxt/modules/nuxt-module-jazz"]
+	path = nuxt/modules/nuxt-module-jazz
+	url = https://github.com/owdproject/nuxt-module-jazz
+[submodule "nuxt/modules/nuxt-module-pinia-persistence"]
+	path = nuxt/modules/nuxt-module-pinia-persistence
+	url = https://github.com/owdproject/nuxt-module-pinia-persistence
+[submodule "nuxt/modules/nuxt-atproto"]
+	path = nuxt/modules/nuxt-atproto
+	url = https://github.com/dxlliv/nuxt-atproto
+[submodule "shared/modules/module-fs"]
+	path = shared/modules/module-fs
+	url = https://github.com/owdproject/module-fs
+[submodule "react/modules/owd-react-kit-react95"]
+	path = react/modules/owd-react-kit-react95
+	url = https://github.com/dxlliv/owd-react-kit-react95
+[submodule "tools/cli"]
+	path = tools/cli
+	url = https://github.com/owdproject/cli
+[submodule "tools/create-owd"]
+	path = tools/create-owd
+	url = https://github.com/owdproject/create-owd
+[submodule "nuxt/themes/nuxt-theme"]
+	path = nuxt/themes/nuxt-theme
+	url = https://github.com/owdproject/nuxt-theme
+[submodule "nuxt/themes/nuxt-theme-nova"]
+	path = nuxt/themes/nuxt-theme-nova
+	url = https://github.com/owdproject/nuxt-theme-nova
+[submodule "nuxt/themes/nuxt-theme-paper"]
+	path = nuxt/themes/nuxt-theme-paper
+	url = https://github.com/owdproject/nuxt-theme-paper
+[submodule "nuxt/themes/nuxt-theme-ui"]
+	path = nuxt/themes/nuxt-theme-ui
+	url = https://github.com/owdproject/nuxt-theme-ui
+[submodule "nuxt/themes/owd-nuxt-theme-gnome"]
+	path = nuxt/themes/owd-nuxt-theme-gnome
+	url = https://github.com/dxlliv/owd-nuxt-theme-gnome
+[submodule "nuxt/themes/owd-nuxt-theme-win11"]
+	path = nuxt/themes/owd-nuxt-theme-win11
+	url = https://github.com/dxlliv/owd-nuxt-theme-win11
+[submodule "nuxt/themes/owd-nuxt-theme-win95"]
+	path = nuxt/themes/owd-nuxt-theme-win95
+	url = https://github.com/dxlliv/owd-nuxt-theme-win95
+[submodule "react/themes/owd-react-theme-win95"]
+	path = react/themes/owd-react-theme-win95
+	url = https://github.com/dxlliv/owd-react-theme-win95

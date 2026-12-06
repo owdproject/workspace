@@ -1,0 +1,4 @@
+# Local-only archive of previous checkouts and snapshots
+/workspaces/caos/
+# Local Codex configuration
+/.agents/

@@ -1,0 +1,284 @@
+version: 1
+owners:
+  - owdproject
+  - dxlliv
+
+# kind values: core, desktop-suite, desktop-template, app, module, theme,
+# framework-integration, tooling
+# Use framework: shared for framework-independent packages.
+repositories:
+  - owner: atproto-os
+    name: client
+    framework: nuxt
+    kind: suite
+    url: https://github.com/atproto-os/client
+  - owner: owdproject
+    name: core
+    framework: shared
+    kind: core
+    url: https://github.com/owdproject/core
+  - owner: owdproject
+    name: nuxt-desktop
+    framework: nuxt
+    kind: desktop-suite
+    url: https://github.com/owdproject/nuxt-desktop
+  - owner: owdproject
+    name: desktop-template
+    framework: nuxt
+    kind: desktop-template
+    url: https://github.com/owdproject/desktop-template
+  - owner: owdproject
+    name: nuxt
+    framework: nuxt
+    kind: framework-integration
+    url: https://github.com/owdproject/nuxt
+    note: OWD integration for Nuxt; not an OWD module.
+  - owner: owdproject
+    name: react-desktop
+    framework: react
+    kind: desktop-suite
+    url: https://github.com/owdproject/react-desktop
+  - owner: owdproject
+    name: react
+    framework: react
+    kind: framework-integration
+    url: https://github.com/owdproject/react
+    note: OWD integration for React; not an OWD module.
+  - owner: owdproject
+    name: angular-desktop
+    framework: angular
+    kind: desktop-suite
+    url: https://github.com/owdproject/angular-desktop
+  - owner: owdproject
+    name: angular
+    framework: angular
+    kind: framework-integration
+    url: https://github.com/owdproject/angular
+    note: OWD integration for Angular; not an OWD module.
+  - owner: owdproject
+    name: astro
+    framework: astro
+    kind: framework-integration
+    url: https://github.com/owdproject/astro
+    note: OWD integration for Astro; not an OWD module.
+  - owner: owdproject
+    name: svelte
+    framework: svelte
+    kind: framework-integration
+    url: https://github.com/owdproject/svelte
+    note: OWD integration for Svelte; not an OWD module.
+  - owner: owdproject
+    name: vue
+    framework: vue
+    kind: framework-integration
+    url: https://github.com/owdproject/vue
+    note: OWD integration for Vue; not an OWD module.
+  - owner: owdproject
+    name: astro-desktop
+    framework: astro
+    kind: desktop-suite
+    url: https://github.com/owdproject/astro-desktop
+  - owner: owdproject
+    name: svelte-desktop
+    framework: svelte
+    kind: desktop-suite
+    url: https://github.com/owdproject/svelte-desktop
+  - owner: owdproject
+    name: vue-desktop
+    framework: vue
+    kind: desktop-suite
+    url: https://github.com/owdproject/vue-desktop
+  - owner: owdproject
+    name: app-template
+    framework: nuxt
+    kind: app
+    url: https://github.com/owdproject/app-template
+  - owner: owdproject
+    name: nuxt-app-about
+    framework: nuxt
+    kind: app
+    url: https://github.com/owdproject/nuxt-app-about
+  - owner: owdproject
+    name: nuxt-app-atproto
+    framework: nuxt
+    kind: app
+    url: https://github.com/owdproject/nuxt-app-atproto
+  - owner: owdproject
+    name: nuxt-app-classic-audioplayer
+    framework: nuxt
+    kind: app
+    url: https://github.com/owdproject/nuxt-app-classic-audioplayer
+  - owner: owdproject
+    name: nuxt-app-classic-videoplayer
+    framework: nuxt
+    kind: app
+    url: https://github.com/owdproject/nuxt-app-classic-videoplayer
+  - owner: owdproject
+    name: nuxt-app-debug
+    framework: nuxt
+    kind: app
+    url: https://github.com/owdproject/nuxt-app-debug
+  - owner: owdproject
+    name: nuxt-app-dino
+    framework: nuxt
+    kind: app
+    url: https://github.com/owdproject/nuxt-app-dino
+  - owner: owdproject
+    name: app-gridsky
+    framework: nuxt
+    kind: app
+    url: https://github.com/owdproject/app-gridsky
+    package: nuxt-app-gridsky
+  - owner: owdproject
+    name: nuxt-app-soundcloud
+    framework: nuxt
+    kind: app
+    url: https://github.com/owdproject/nuxt-app-soundcloud
+  - owner: owdproject
+    name: nuxt-app-terminal
+    framework: nuxt
+    kind: app
+    url: https://github.com/owdproject/nuxt-app-terminal
+  - owner: owdproject
+    name: nuxt-app-todo
+    framework: nuxt
+    kind: app
+    url: https://github.com/owdproject/nuxt-app-todo
+  - owner: owdproject
+    name: nuxt-app-twitch-chat
+    framework: nuxt
+    kind: app
+    url: https://github.com/owdproject/nuxt-app-twitch-chat
+  - owner: owdproject
+    name: nuxt-app-wasmboy
+    framework: nuxt
+    kind: app
+    url: https://github.com/owdproject/nuxt-app-wasmboy
+  - owner: owdproject
+    name: nuxt-app-youtube
+    framework: nuxt
+    kind: app
+    url: https://github.com/owdproject/nuxt-app-youtube
+  - owner: dxlliv
+    name: owd-app-slowroads
+    framework: nuxt
+    kind: app
+    url: https://github.com/dxlliv/owd-app-slowroads
+
+  - owner: owdproject
+    name: module-template
+    framework: nuxt
+    kind: module
+    url: https://github.com/owdproject/module-template
+  - owner: owdproject
+    name: nuxt-kit-nuxt-ui
+    framework: nuxt
+    kind: module
+    url: https://github.com/owdproject/nuxt-kit-nuxt-ui
+  - owner: owdproject
+    name: nuxt-kit-primevue
+    framework: nuxt
+    kind: module
+    url: https://github.com/owdproject/nuxt-kit-primevue
+  - owner: owdproject
+    name: nuxt-kit-tailwind
+    framework: nuxt
+    kind: module
+    url: https://github.com/owdproject/nuxt-kit-tailwind
+  - owner: owdproject
+    name: nuxt-module-atproto
+    framework: nuxt
+    kind: module
+    url: https://github.com/owdproject/nuxt-module-atproto
+  - owner: owdproject
+    name: nuxt-module-atproto-jetstream
+    framework: nuxt
+    kind: module
+    url: https://github.com/owdproject/nuxt-module-atproto-jetstream
+  - owner: owdproject
+    name: nuxt-module-atproto-persistence
+    framework: nuxt
+    kind: module
+    url: https://github.com/owdproject/nuxt-module-atproto-persistence
+  - owner: owdproject
+    name: nuxt-module-fs
+    framework: nuxt
+    kind: module
+    url: https://github.com/owdproject/nuxt-module-fs
+  - owner: owdproject
+    name: nuxt-module-jazz
+    framework: nuxt
+    kind: module
+    url: https://github.com/owdproject/nuxt-module-jazz
+  - owner: owdproject
+    name: nuxt-module-pinia-persistence
+    framework: nuxt
+    kind: module
+    url: https://github.com/owdproject/nuxt-module-pinia-persistence
+  - owner: dxlliv
+    name: nuxt-atproto
+    framework: nuxt
+    kind: module
+    url: https://github.com/dxlliv/nuxt-atproto
+  - owner: owdproject
+    name: module-fs
+    framework: shared
+    kind: module
+    url: https://github.com/owdproject/module-fs
+  - owner: dxlliv
+    name: owd-react-kit-react95
+    framework: react
+    kind: module
+    url: https://github.com/dxlliv/owd-react-kit-react95
+  - owner: owdproject
+    name: cli
+    framework: shared
+    kind: tooling
+    url: https://github.com/owdproject/cli
+  - owner: owdproject
+    name: create-owd
+    framework: shared
+    kind: tooling
+    url: https://github.com/owdproject/create-owd
+
+  - owner: owdproject
+    name: nuxt-theme
+    framework: nuxt
+    kind: theme
+    url: https://github.com/owdproject/nuxt-theme
+    note: Its package metadata currently duplicates the nuxt-theme-ui package name; resolve before treating both as publishable packages.
+  - owner: owdproject
+    name: nuxt-theme-nova
+    framework: nuxt
+    kind: theme
+    url: https://github.com/owdproject/nuxt-theme-nova
+  - owner: owdproject
+    name: nuxt-theme-paper
+    framework: nuxt
+    kind: theme
+    url: https://github.com/owdproject/nuxt-theme-paper
+  - owner: owdproject
+    name: nuxt-theme-ui
+    framework: nuxt
+    kind: theme
+    url: https://github.com/owdproject/nuxt-theme-ui
+  - owner: dxlliv
+    name: owd-nuxt-theme-gnome
+    framework: nuxt
+    kind: theme
+    url: https://github.com/dxlliv/owd-nuxt-theme-gnome
+  - owner: dxlliv
+    name: owd-nuxt-theme-win11
+    framework: nuxt
+    kind: theme
+    url: https://github.com/dxlliv/owd-nuxt-theme-win11
+  - owner: dxlliv
+    name: owd-nuxt-theme-win95
+    framework: nuxt
+    kind: theme
+    url: https://github.com/dxlliv/owd-nuxt-theme-win95
+  - owner: dxlliv
+    name: owd-react-theme-win95
+    framework: react
+    kind: theme
+    url: https://github.com/dxlliv/owd-react-theme-win95
